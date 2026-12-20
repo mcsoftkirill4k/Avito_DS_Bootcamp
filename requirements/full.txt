@@ -1,0 +1,7 @@
+-r ../requirements.txt
+peft>=0.15,<0.19
+accelerate>=1.5,<2
+bitsandbytes>=0.45,<0.50
+sentencepiece>=0.2
+lightgbm>=4,<5
+xgboost>=2.1,<4
