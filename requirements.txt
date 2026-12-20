@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+threadpoolctl>=3
+torch>=2.6,<3
+transformers>=4.51,<5
+catboost>=1.2.8,<2
+ipykernel>=6

@@ -1,0 +1,14 @@
+data/
+runs/
+*.csv
+*.npz
+*.npy
+*.zip
+*.jsonl
+*.pt
+*.safetensors
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+catboost_info/
